@@ -1,0 +1,45 @@
+{
+  "name": "jquery-projects",
+  "version": "1.0.0",
+  "description": "Comprehensive jQuery fundamentals and advanced concepts guide with practical examples",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "serve": "http-server . -p 8000",
+    "example:basics": "node -e \"require('./basics.js')\"",
+    "example:effects": "node -e \"require('./effects.js')\"",
+    "example:ajax": "node -e \"require('./ajax.js')\"",
+    "example:events": "node -e \"require('./events.js')\""
+  },
+  "keywords": [
+    "jquery",
+    "javascript",
+    "dom-manipulation",
+    "ajax",
+    "events",
+    "effects",
+    "animations",
+    "selectors",
+    "plugins"
+  ],
+  "author": "Muhammad Aziq Rauf",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaziy/JQuery-Projects.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aaziy/JQuery-Projects/issues"
+  },
+  "homepage": "https://github.com/aaziy/JQuery-Projects#readme",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "jquery": "^3.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
